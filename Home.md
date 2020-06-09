@@ -21,3 +21,5 @@ There are four methods you need to implement in your Custom Script class yoursel
 Once you finish writing your codes, compile it into a dll and copy it into the Wardeclarer `Scripts` folder  
   
 After that, double-click the wardeclarer.exe and your script will showup in the script selector if your script dll is correct  
+## See Also  
+[Guide](Guide)
