@@ -14,11 +14,11 @@ class CustomScript : WDCScript
 There are four methods you need to implement in your Custom Script class yourself:  
 Method Name|Parameters|Description
 ----------------|--------------|---------------------
-`BeforeRunScript`|  
-`Init`|  
-`MouseClicked`|  
-`Update`|  
-`SetRenderPanel`|  
+`BeforeRunScript`|None|Before running the script  
+`Init`|#1 Windown Height (type: Int32)<br>#2 Window Width (type: Int32)|Initizate the script  
+`MouseClicked`|#1 Mouse Position X (type: Int32)<br>#2 Mouse Position Y (type: Int32)|Triggered when mouse click the app  
+`Update`|Graphic object (type: System.Drawing.Graphic)|Called by the app when update each frame  
+`SetRenderPanel`|frmRenderPanel class object|If you need to change the canvas background  
 ### 3. Run  
 Once you finish writing your codes, compile it into a dll and copy it into the Wardeclarer `Scripts` folder  
   
