@@ -16,6 +16,13 @@ parameter name|type|description
 ### SpriteMovement  
 The SpriteMovement is a virtual class can control the sprite movement in the canvas  
 You can't use this class directly, you need to inherit this class and impelment your own movement class  
+  
+You need to impelement the following methods once you create your own movement controller class  
+Method Name|Parameters|Description
+-----------|----------|-----------
+`GetNext`|None|Get Next avaliable position  
+`GextNextX`|None|Get Next X Position    
+`GextNextY`|None|Get Next Y Position    
 #### SpriteAxisMovement  
 The SpriteAxisMovement class inherit from the SpriteMovement class which can control sprite move along a spific axis (X or Y)  
 ```
