@@ -1,4 +1,4 @@
-Welcome to the Wardeclarer wiki!
+# Welcome to the Wardeclarer wiki!
 
 ## Scripting
 You need to follow these steps if you want to create your own script
