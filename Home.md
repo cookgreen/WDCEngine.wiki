@@ -2,7 +2,7 @@
 
 ## Scripting
 You need to follow these steps if you want to create your own script
-### 1. Create your custom script class inherit from `WDCScript`
+### 1. Create your custom script class inherit from [`WDCScript`](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/Script/WDCScript.cs)
 For example, you have a project named `CustomScript`, you need to make this class inherit from `WDCScript` like this:  
 ```
 class CustomScript : WDCScript
@@ -12,11 +12,13 @@ class CustomScript : WDCScript
 ```
 ### 2. Implement the methods  
 There are four methods you need to implement in your Custom Script class yourself:  
-`BeforeRunScript`  
-`Init`  
-`MouseClicked`  
-`Update`  
-`SetRenderPanel`  
+Method Name|Parameters|Description
+----------------|--------------|---------------------
+`BeforeRunScript`|  
+`Init`|  
+`MouseClicked`|  
+`Update`|  
+`SetRenderPanel`|  
 ### 3. Run  
 Once you finish writing your codes, compile it into a dll and copy it into the Wardeclarer `Scripts` folder  
   
