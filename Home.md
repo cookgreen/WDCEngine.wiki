@@ -16,7 +16,6 @@ Method Name|Parameters|Description
 ----------------|--------------|---------------------
 `BeforeRunScript`|None|Before running the script  
 `Init`|#1 Windown Height (type: Int32)<br>#2 Window Width (type: Int32)|Initizate the script  
-`MouseClicked`|#1 Mouse Position X (type: Int32)<br>#2 Mouse Position Y (type: Int32)|Triggered when mouse click the app  
 `Update`|Graphic object (type: System.Drawing.Graphic)|Called by the app when update each frame  
 `SetRenderPanel`|frmRenderPanel class object|If you need to change the canvas background  
 ### 3. Run  
