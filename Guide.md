@@ -43,4 +43,6 @@ Then you can use `Sprite.MoveTo` to move the sprite
 This class will render a ordered option widget without background  
 ### [GDIStaticText](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/UI/GDIStaticText.cs)  
 This class will render a static text widget in the canvas  
+### [GDISpriteButton](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/UI/GDISpriteButton.cs)  
+This class will render a clickable image button  
  
