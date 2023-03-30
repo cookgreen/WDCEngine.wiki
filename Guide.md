@@ -1,5 +1,5 @@
 # Useful Classes  
-## Wardeclarer.Game
+## WDC.Game
 ### [Sprite](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/Game/Sprite.cs)  
 The Sprite is the main actor in the game, if you want to create a sprite, use the following code:
 ```
