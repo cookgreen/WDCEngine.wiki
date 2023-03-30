@@ -1,6 +1,6 @@
 # Useful Classes  
 ## WDC.Game
-### [Sprite](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/Game/Sprite.cs)  
+### [Sprite](https://github.com/cookgreen/WDC/blob/master/WDC.Engine/Game/Sprite.cs)  
 The Sprite is the main actor in the game, if you want to create a sprite, use the following code:
 ```
 Sprite s = new Sprite( ... )
@@ -13,7 +13,7 @@ parameter name|type|description
 `collideCheckTolerance` | float | will control the collide check  
 `scale` | float | sprite scale  
 `alignment` | AlignMethod | sprite alignment method  
-### [SpriteMovement](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/Game/SpriteMovement.cs)  
+### [SpriteMovement](https://github.com/cookgreen/WDC/blob/master/WDC.Engine/Game/SpriteMovement.cs)  
 The SpriteMovement is a virtual class can control the sprite movement in the canvas  
 You can't use this class directly, you need to inherit this class and impelment your own movement class  
   
@@ -39,10 +39,10 @@ parameter name|type|description
 Once you create this object, you can use `Sprite.SetSteering` to assign this movement controller to the sprite  
 Then you can use `Sprite.MoveTo` to move the sprite  
 ## WDC.UI  
-### [GDISelectableOption](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/UI/GDISelectableOption.cs)  
+### [GDISelectableOption](https://github.com/cookgreen/WDC/blob/master/WDC.Engine/UI/GDISelectableOption.cs)  
 This class will render a ordered option widget without background  
-### [GDIStaticText](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/UI/GDIStaticText.cs)  
+### [GDIStaticText](https://github.com/cookgreen/WDC/blob/master/WDC.Engine/UI/GDIStaticText.cs)  
 This class will render a static text widget in the canvas  
-### [GDISpriteButton](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/UI/GDISpriteButton.cs)  
+### [GDISpriteButton](https://github.com/cookgreen/WDC/blob/master/WDC.Engine/UI/GDISpriteButton.cs)  
 This class will render a clickable image button  
  
