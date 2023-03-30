@@ -38,7 +38,7 @@ parameter name|type|description
   
 Once you create this object, you can use `Sprite.SetSteering` to assign this movement controller to the sprite  
 Then you can use `Sprite.MoveTo` to move the sprite  
-## Wardeclarer.UI  
+## WDC.UI  
 ### [GDISelectableOption](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/UI/GDISelectableOption.cs)  
 This class will render a ordered option widget without background  
 ### [GDIStaticText](https://github.com/cookgreen/Wardeclarer/blob/master/Wardeclarer/UI/GDIStaticText.cs)  
