@@ -1,4 +1,4 @@
-# Useful Classes  
+# API  
 ## WDC.Game
 ### [Sprite](https://github.com/cookgreen/WDC/blob/master/WDC.Engine/Game/Sprite.cs)  
 The Sprite is the main actor in the game, if you want to create a sprite, use the following code:
